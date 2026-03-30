@@ -1,0 +1,3 @@
+set(__QT_DEPLOY_TARGET_analyzer_frontend_FILE C:/Users/hushkyss/Desktop/nalyzer+/frontend/build/analyzer_frontend.exe)
+set(__QT_DEPLOY_TARGET_analyzer_frontend_TYPE EXECUTABLE)
+set(__QT_DEPLOY_TARGET_analyzer_frontend_RUNTIME_DLLS C:/Qt/6.11.0/mingw_64/bin/Qt6QuickControls2.dll;C:/Qt/6.11.0/mingw_64/bin/Qt6QuickTemplates2.dll;C:/Qt/6.11.0/mingw_64/bin/Qt6Quick.dll;C:/Qt/6.11.0/mingw_64/bin/Qt6OpenGL.dll;C:/Qt/6.11.0/mingw_64/bin/Qt6QmlMeta.dll;C:/Qt/6.11.0/mingw_64/bin/Qt6QmlWorkerScript.dll;C:/Qt/6.11.0/mingw_64/bin/Qt6Gui.dll;C:/Qt/6.11.0/mingw_64/bin/Qt6QmlModels.dll;C:/Qt/6.11.0/mingw_64/bin/Qt6Qml.dll;C:/Qt/6.11.0/mingw_64/bin/Qt6Network.dll;C:/Qt/6.11.0/mingw_64/bin/Qt6Core.dll)

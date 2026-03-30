@@ -1,0 +1,3 @@
+C:/Users/hushkyss/Desktop/nalyzer+/backend/build/CMakeFiles/nalyzer_backend.dir
+C:/Users/hushkyss/Desktop/nalyzer+/backend/build/CMakeFiles/edit_cache.dir
+C:/Users/hushkyss/Desktop/nalyzer+/backend/build/CMakeFiles/rebuild_cache.dir

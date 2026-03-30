@@ -1,0 +1,15 @@
+<RCC>
+    <qresource prefix="/">
+        <file>qml/main.qml</file>
+        <file>qml/pages/DashboardPage.qml</file>
+        <file>qml/pages/ProcessesPage.qml</file>
+        <file>qml/pages/NetworkPage.qml</file>
+        <file>qml/pages/FirewallPage.qml</file>
+        <file>qml/pages/AntivirusPage.qml</file>
+        <file>qml/pages/IncidentsPage.qml</file>
+        <file>qml/pages/LogsPage.qml</file>
+        <file>qml/pages/SettingsPage.qml</file>
+        <file alias="icons/nalyzer.png">resources/icons/nalyzer.png</file>
+        <file alias="icons/nalyzer.ico">resources/icons/nalyzer.ico</file>
+    </qresource>
+</RCC>

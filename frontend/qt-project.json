@@ -1,0 +1,45 @@
+{
+  "project": {
+    "name": "NalyzerPlus Frontend",
+    "version": "3.0.0",
+    "description": "Modern Qt 6/QML frontend for Nalyzer+ security application",
+    "type": "application",
+    "entry": "qml/main.qml"
+  },
+  "build": {
+    "system": "cmake",
+    "config": "Release",
+    "qt_version": "6.8",
+    "modules": [
+      "Core",
+      "Quick",
+      "QuickControls2",
+      "Graphs",
+      "WebSockets",
+      "Network",
+      "Multimedia",
+      "Svg"
+    ]
+  },
+  "dependencies": {
+    "qt": "^6.8.0",
+    "cmake": "^3.20.0"
+  },
+  "platforms": [
+    "windows-10",
+    "windows-11",
+    "linux-gcc",
+    "linux-clang"
+  ],
+  "deployment": {
+    "windows": {
+      "installer": "inno",
+      "deploy_qt": true,
+      "runtime": true
+    },
+    "linux": {
+      "packages": ["appimage", "snap", "flatpak"],
+      "desktop_file": true
+    }
+  }
+}

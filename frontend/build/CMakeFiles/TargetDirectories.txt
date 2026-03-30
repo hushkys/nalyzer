@@ -1,0 +1,10 @@
+C:/Users/hushkyss/Desktop/nalyzer+/frontend/build/CMakeFiles/analyzer_frontend.dir
+C:/Users/hushkyss/Desktop/nalyzer+/frontend/build/CMakeFiles/analyzer_frontend_qmlimportscan.dir
+C:/Users/hushkyss/Desktop/nalyzer+/frontend/build/CMakeFiles/edit_cache.dir
+C:/Users/hushkyss/Desktop/nalyzer+/frontend/build/CMakeFiles/rebuild_cache.dir
+C:/Users/hushkyss/Desktop/nalyzer+/frontend/build/CMakeFiles/list_install_components.dir
+C:/Users/hushkyss/Desktop/nalyzer+/frontend/build/CMakeFiles/install.dir
+C:/Users/hushkyss/Desktop/nalyzer+/frontend/build/CMakeFiles/install/local.dir
+C:/Users/hushkyss/Desktop/nalyzer+/frontend/build/CMakeFiles/install/strip.dir
+C:/Users/hushkyss/Desktop/nalyzer+/frontend/build/CMakeFiles/analyzer_frontend_autogen_timestamp_deps.dir
+C:/Users/hushkyss/Desktop/nalyzer+/frontend/build/CMakeFiles/analyzer_frontend_autogen.dir

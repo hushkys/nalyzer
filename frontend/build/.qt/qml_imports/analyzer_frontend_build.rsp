@@ -1,0 +1,9 @@
+-rootPath
+C:/Users/hushkyss/Desktop/nalyzer+/frontend
+-cmake-output
+-output-file
+C:/Users/hushkyss/Desktop/nalyzer+/frontend/build/.qt/qml_imports/analyzer_frontend_build.cmake
+-importPath
+C:/Users/hushkyss/Desktop/nalyzer+/frontend/build
+-importPath
+C:/Qt/6.11.0/mingw_64/qml

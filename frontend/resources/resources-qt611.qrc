@@ -1,0 +1,57 @@
+<RCC>
+    <qresource prefix="/">
+        <!-- QML Files -->
+        <file>qml/main.qml</file>
+        <file>qml/styles/ModernTheme.qml</file>
+        <file>qml/styles/Theme.qml</file>
+        
+        <!-- Modern Qt 6.11 Components -->
+        <file>qml/components/ModernGlassCard.qml</file>
+        <file>qml/components/ModernGlassButton.qml</file>
+        <file>qml/components/GlassCard.qml</file>
+        <file>qml/components/GlassButton.qml</file>
+        <file>qml/components/ModernProgressBar.qml</file>
+        <file>qml/components/ProgressBar.qml</file>
+        
+        <!-- Modern Pages -->
+        <file>qml/pages/ModernDashboardPage.qml</file>
+        <file>qml/pages/DashboardPage.qml</file>
+        <file>qml/pages/ProcessesPage.qml</file>
+        <file>qml/pages/NetworkPage.qml</file>
+        <file>qml/pages/FirewallPage.qml</file>
+        <file>qml/pages/AntivirusPage.qml</file>
+        <file>qml/pages/IncidentsPage.qml</file>
+        <file>qml/pages/LogsPage.qml</file>
+        <file>qml/pages/SettingsPage.qml</file>
+        
+        <!-- Icons -->
+        <file>resources/icons/nalyzer.png</file>
+        <file>resources/icons/nalyzer.ico</file>
+        
+        <!-- Fonts -->
+        <file>resources/fonts/SegoeUI.ttf</file>
+        <file>resources/fonts/SegoeUI-Variable.ttf</file>
+        
+        <!-- Shaders for Qt 6.11 -->
+        <file>resources/shaders/glassmorphism.frag</file>
+        <file>resources/shaders/glassmorphism.vert</file>
+        <file>resources/shaders/3d-effect.frag</file>
+        <file>resources/shaders/3d-effect.vert</file>
+        
+        <!-- Canvas Painter Resources -->
+        <file>resources/canvas/gradients.json</file>
+        <file>resources/canvas/patterns.json</file>
+        <file>resources/canvas/effects.json</file>
+        
+        <!-- Timeline Resources -->
+        <file>resources/timeline/dashboard.json</file>
+        <file>resources/timeline/transitions.json</file>
+        <file>resources/timeline/animations.json</file>
+        
+        <!-- StyleKit Resources -->
+        <file>resources/stylekit/themes.json</file>
+        <file>resources/stylekit/colors.json</file>
+        <file>resources/stylekit/gradients.json</file>
+        <file>resources/stylekit/effects.json</file>
+    </qresource>
+</RCC>
